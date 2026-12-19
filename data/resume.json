@@ -1,0 +1,333 @@
+{
+  "person": {
+    "name": "JeQa Powe",
+    "headline": "Data Science | Defense IT & Economics Consultant | Network/Operations/Geospatial Analytics",
+    "email": "jeqa.powe@outlook.com",
+    "phone": "(850) 408-2134",
+    "linkedin": "https://www.linkedin.com/in/jeqapowe",
+    "github": "https://github.com/Tenken73",
+    "location": "DC Metro, MD",
+    "summary": "Versatile operations research and IT analyst with 10+ years in federal defense, healthcare, and retail; U.S. Army National Guard veteran, excelling in high-stakes leadership and community service. Delivered $2M+ savings via regression/LLM modeling and geospatial/network analysis; founded Black Winter LLC. Howard Economics PhD Candidate (urban agribusiness)."
+  },
+  "lanes": {
+    "academic": "Academic",
+    "professional": "Professional",
+    "business": "Business"
+  },
+  "entries": [
+    {
+      "id": "penn-state",
+      "lane": "academic",
+      "kind": "school",
+      "organization": "Penn State University",
+      "title": "Engineering & Finance coursework (77 credits)",
+      "location": "Beaver, PA",
+      "dates": "2011 – 2014",
+      "start": 2011,
+      "end": 2014,
+      "logo": "assets/logos/penn-state.svg",
+      "highlights": [
+        "Completed 77 credits in engineering and finance",
+        "Elected Penn State Beaver student government (CCSG) President",
+        "Walked on to the basketball team"
+      ],
+      "tools": []
+    },
+    {
+      "id": "army-national-guard",
+      "lane": "professional",
+      "kind": "service",
+      "organization": "US Army National Guard",
+      "title": "Infantry / MLRS / Contracted Cadet (11B/13P/09R)",
+      "location": "PA / FL",
+      "dates": "2014 – 2018",
+      "start": 2014,
+      "end": 2018,
+      "logo": "assets/logos/army-national-guard.svg",
+      "highlights": [
+        "Served as infantryman, MLRS crew member, and contracted cadet",
+        "Military tactics and logistics experience"
+      ],
+      "tools": []
+    },
+    {
+      "id": "santa-fe-college",
+      "lane": "academic",
+      "kind": "school",
+      "organization": "Santa Fe College",
+      "title": "A.A. Economics",
+      "location": "Gainesville, FL",
+      "dates": "Completed 2017",
+      "start": 2015,
+      "end": 2017,
+      "logo": "assets/logos/santa-fe-college.svg",
+      "highlights": ["Associate of Arts in Economics"],
+      "tools": []
+    },
+    {
+      "id": "university-of-florida",
+      "lane": "academic",
+      "kind": "school",
+      "organization": "University of Florida",
+      "title": "B.S. Food & Resource Economics",
+      "location": "Gainesville, FL",
+      "dates": "Completed 2020",
+      "start": 2017,
+      "end": 2020,
+      "logo": "assets/logos/university-of-florida.svg",
+      "highlights": ["Bachelor of Science in Food & Resource Economics"],
+      "tools": []
+    },
+    {
+      "id": "exactech",
+      "lane": "professional",
+      "kind": "job",
+      "organization": "Exactech",
+      "title": "Information Systems Analyst → IT Support Specialist",
+      "location": "Gainesville, FL",
+      "dates": "April 2019 – March 2020",
+      "start": 2019.25,
+      "end": 2020.2,
+      "logo": "",
+      "highlights": [
+        "Saved 200+ daily work hours by scripting automation tools using PowerShell and Python for global medical device operations",
+        "Led Windows 10 enterprise upgrade for 85% of international workstations, managing project coordination across time zones"
+      ],
+      "tools": ["PowerShell", "Python", "Windows 10"]
+    },
+    {
+      "id": "chanel",
+      "lane": "professional",
+      "kind": "job",
+      "organization": "Chanel",
+      "title": "Senior IT Solutions Analyst",
+      "location": "New York, NY / Remote",
+      "dates": "May 2020 – August 2023",
+      "start": 2020.33,
+      "end": 2023.6,
+      "logo": "",
+      "highlights": [
+        "Provided remote technical support for 150+ international boutiques, managing POS systems and inventory networks",
+        "Analyzed trending technical issues and developed data-driven quality improvement initiatives",
+        "Created technical documentation in Jira/Confluence, streamlining workflows through process automation"
+      ],
+      "tools": ["Jira", "Confluence", "POS Systems"]
+    },
+    {
+      "id": "black-winter",
+      "lane": "business",
+      "kind": "business",
+      "organization": "Black Winter, LLC",
+      "title": "Founder, CEO / Principal Consultant",
+      "location": "Washington, DC Metro",
+      "dates": "January 2021 – Present",
+      "start": 2021,
+      "end": null,
+      "logo": "assets/logos/black-winter.png",
+      "highlights": [
+        "Identified $100K+ in cost reduction opportunities for small to medium businesses",
+        "Developed network analysis frameworks, economic impact studies, data visualizations, and web platforms",
+        "Advised 20+ early career professionals on resume strategy, certifications, and pathway planning"
+      ],
+      "tools": ["Economic Analysis", "Network Analysis", "Web Platforms"],
+      "link": "#business"
+    },
+    {
+      "id": "black-men-xcel",
+      "lane": "academic",
+      "kind": "conference",
+      "organization": "Black Enterprise Black Men Xcel Summit",
+      "title": "Attendee",
+      "location": "Virtual",
+      "dates": "2021",
+      "start": 2021.5,
+      "end": 2021.5,
+      "logo": "",
+      "highlights": [],
+      "tools": []
+    },
+    {
+      "id": "howard-ma",
+      "lane": "academic",
+      "kind": "school",
+      "organization": "Howard University",
+      "title": "M.A. Economics",
+      "location": "Washington, DC",
+      "dates": "Completed 2022",
+      "start": 2021,
+      "end": 2022,
+      "logo": "assets/logos/howard-university.svg",
+      "highlights": ["Thesis: Economic Benefits of Urban Agriculture"],
+      "tools": ["Difference-in-Differences", "Spatial Econometrics", "GIS"],
+      "link": "#academic"
+    },
+    {
+      "id": "fedgis",
+      "lane": "academic",
+      "kind": "conference",
+      "organization": "ESRI Federal GIS Conference (FEDGIS)",
+      "title": "Participant",
+      "location": "Washington, DC",
+      "dates": "2022",
+      "start": 2022.1,
+      "end": 2022.1,
+      "logo": "",
+      "highlights": [],
+      "tools": []
+    },
+    {
+      "id": "jwac",
+      "lane": "professional",
+      "kind": "job",
+      "organization": "Joint Warfare Analysis Center (JWAC)",
+      "title": "Research Operations Analyst",
+      "location": "Dahlgren, VA",
+      "dates": "June 2022 – March 2023",
+      "start": 2022.42,
+      "end": 2023.2,
+      "logo": "",
+      "highlights": [
+        "Designed and implemented a large language model for foreign target network analysis with MIT Lincoln Laboratory data scientists",
+        "Developed multi-modal ML capabilities to enhance network mapping accuracy by 40%",
+        "Briefed senior DoD leadership on research findings and operational recommendations"
+      ],
+      "tools": ["Python", "R", "IBM DB2", "ArcGIS", "Power BI", "LLMs"]
+    },
+    {
+      "id": "basquiat-fellowship",
+      "lane": "academic",
+      "kind": "fellowship",
+      "organization": "Mercatus Center at George Mason University",
+      "title": "Frederic Basquiat Fellowship (Scholar)",
+      "location": "Fairfax, VA",
+      "dates": "2022 – 2023",
+      "start": 2022.5,
+      "end": 2023.5,
+      "logo": "",
+      "highlights": [],
+      "tools": []
+    },
+    {
+      "id": "aea-summer",
+      "lane": "academic",
+      "kind": "conference",
+      "organization": "American Economic Association Summer Conference",
+      "title": "Presenter",
+      "location": "Washington, DC",
+      "dates": "2022, 2023",
+      "start": 2022.6,
+      "end": 2023.6,
+      "logo": "",
+      "highlights": ["Presented \"Economic Changes & Small Farmers: An Analysis on America's Hidden Lifeline\" (2023)"],
+      "tools": []
+    },
+    {
+      "id": "fbi",
+      "lane": "professional",
+      "kind": "job",
+      "organization": "Federal Bureau of Investigation",
+      "title": "IT Support Specialist (Contractor)",
+      "location": "Quantico, VA",
+      "dates": "April 2023 – July 2023",
+      "start": 2023.25,
+      "end": 2023.55,
+      "logo": "",
+      "highlights": [
+        "Managed IT systems across secure and unclassified environments, ensuring DISA STIG compliance",
+        "Provided secure remote support using SCCM, Bomgar, and RDP"
+      ],
+      "tools": ["SCCM", "Bomgar", "RDP", "DISA STIG"]
+    },
+    {
+      "id": "community-of-hope",
+      "lane": "professional",
+      "kind": "job",
+      "organization": "Community of Hope DC",
+      "title": "Lead IT Support Specialist",
+      "location": "Washington, DC",
+      "dates": "November 2023 – March 2025",
+      "start": 2023.85,
+      "end": 2025.2,
+      "logo": "",
+      "highlights": [
+        "Analyzed technical systems for cost reduction, identifying $35K in annual savings through process optimization",
+        "Led IT infrastructure projects and produced monthly analytical reports on security and asset management"
+      ],
+      "tools": ["M365", "Asset Management", "Reporting"]
+    },
+    {
+      "id": "sla-speaker",
+      "lane": "academic",
+      "kind": "conference",
+      "organization": "Special Libraries Association (SLA)",
+      "title": "Speaker",
+      "location": "Kingston, RI",
+      "dates": "2024",
+      "start": 2024.5,
+      "end": 2024.5,
+      "logo": "",
+      "highlights": [],
+      "tools": []
+    },
+    {
+      "id": "assa",
+      "lane": "academic",
+      "kind": "conference",
+      "organization": "Allied Social Sciences Association (ASSA)",
+      "title": "Conference",
+      "location": "San Francisco, CA",
+      "dates": "2025",
+      "start": 2025,
+      "end": 2025,
+      "logo": "",
+      "highlights": [],
+      "tools": []
+    },
+    {
+      "id": "uic-bowhead",
+      "lane": "professional",
+      "kind": "job",
+      "organization": "UIC Bowhead",
+      "title": "Data Analyst III (Contractor)",
+      "location": "Stafford, VA",
+      "dates": "March 2025 – May 2025",
+      "start": 2025.17,
+      "end": 2025.4,
+      "logo": "",
+      "highlights": [
+        "Conducted regression analysis on fleet maintenance data, identifying $2M in potential cost savings through predictive maintenance scheduling",
+        "Applied statistical methods and data visualization to support naval research programs"
+      ],
+      "tools": ["Regression", "Data Visualization", "Reporting"]
+    },
+    {
+      "id": "uc-san-diego",
+      "lane": "academic",
+      "kind": "school",
+      "organization": "University of California San Diego",
+      "title": "Post Graduate Calc Courses",
+      "location": "",
+      "dates": "Spring A, B 2025",
+      "start": 2025.2,
+      "end": 2025.45,
+      "logo": "assets/logos/uc-san-diego.svg",
+      "highlights": ["Post graduate calculus coursework, Spring A and B terms"],
+      "tools": []
+    },
+    {
+      "id": "howard-phd",
+      "lane": "academic",
+      "kind": "school",
+      "organization": "Howard University",
+      "title": "PhD Candidate, Economics (Urban Agribusiness)",
+      "location": "Washington, DC",
+      "dates": "PhD Candidate 2026",
+      "start": 2025.5,
+      "end": null,
+      "logo": "assets/logos/howard-university.svg",
+      "highlights": ["Research on food access, urban agriculture, and economic opportunity"],
+      "tools": ["R", "Python", "ArcGIS", "Spatial Econometrics"],
+      "link": "#academic"
+    }
+  ]
+}
