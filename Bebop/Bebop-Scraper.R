@@ -42,7 +42,7 @@ KITSU_URL <- "https://kitsu.io/api/edge"
 MAL_URL <- "https://api.jikan.moe/v4"
 
 # Output directory (will be created if doesn't exist)
-OUTPUT_DIR <- "C:/Users/Jeqap/Desktop/Shunsui/Missions/Mission Files/Code/Tenken73.github.io/data"
+OUTPUT_DIR <- Sys.getenv("BEBOP_OUTPUT_DIR", unset = "data")
 
 # Create output directory
 if (!dir.exists(OUTPUT_DIR)) {
@@ -491,7 +491,7 @@ head(results)
   
   **Solution**: Create data folder manually:
   ```r
-dir.create("C:/Users/Jeqap/Desktop/Shunsui/Missions/Mission Files/Code/Tenken73.github.io/data", 
+dir.create("data", 
            recursive = TRUE, 
            showWarnings = FALSE)
 ```
