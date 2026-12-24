@@ -1,0 +1,91 @@
+{
+  "filters": [
+    { "id": "all", "label": "All" },
+    { "id": "data", "label": "Data" },
+    { "id": "esports", "label": "Esports & Business" },
+    { "id": "ai", "label": "AI / ML" },
+    { "id": "research", "label": "Research" }
+  ],
+  "projects": [
+    {
+      "id": "kintsugi",
+      "name": "BW-Kintsugi",
+      "icon": "🏺",
+      "status": "beta",
+      "statusLabel": "Beta · stabilizing",
+      "categories": ["esports", "data"],
+      "description": "Team stats and scouting app for the Black Winter Esports Marvel Rivals roster: match history, hero pools, trends, and team views, published from a local data pipeline to a shared web app.",
+      "tools": ["Python", "Streamlit", "SQLite", "Data Pipelines"],
+      "links": [{ "label": "Live App", "url": "https://bw-kintsugi.streamlit.app" }]
+    },
+    {
+      "id": "ucb-overlays",
+      "name": "UCB Universal Overlays",
+      "icon": "🎮",
+      "status": "live",
+      "statusLabel": "Live",
+      "categories": ["esports"],
+      "description": "Tournament broadcast kit built for UCB (Ultimate Competitive Battlegrounds): call board, brackets, and 22 stream layouts. Works with start.gg or offline, in Chrome + OBS, no install. Used at UCB Local Legends 3.",
+      "tools": ["HTML/JS", "start.gg API", "OBS", "vMix"],
+      "links": [
+        { "label": "Overlay Kit", "url": "https://github.com/Tenken73/Black_Winter/tree/main/UCB/Overlays/Templates" },
+        {
+          "label": "Local Legends 3 Version",
+          "url": "https://github.com/Tenken73/Black_Winter/tree/main/UCB/Overlays/LL3"
+        }
+      ]
+    },
+    {
+      "id": "bebop-protocol",
+      "name": "Bebop Protocol",
+      "icon": "🚀",
+      "status": "in-progress",
+      "statusLabel": "Updating",
+      "categories": ["data"],
+      "description": "Interactive dashboard for anime analysis, community sentiment, and trend visualization, built on scraped AniList, MAL, and OMDb data and award histories.",
+      "tools": ["R", "Data Viz", "EDA", "Interactive"],
+      "links": [
+        { "label": "Live Dashboard", "url": "Bebop-Protocol.html" },
+        { "label": "Code", "url": "https://github.com/Tenken73/Tenken73.github.io/tree/main/Bebop" }
+      ]
+    },
+    {
+      "id": "nba-trade-net-work",
+      "name": "NBA Trade Net Work",
+      "icon": "🏀",
+      "status": "in-progress",
+      "statusLabel": "Updating",
+      "categories": ["data"],
+      "description": "Graph analysis visualizing player movement, team trade centrality, and competitive network structures.",
+      "tools": ["Network Analysis", "Centrality", "Interactive"],
+      "links": [
+        { "label": "Interactive Demo", "url": "TradeNetWork.html" },
+        { "label": "Code", "url": "https://github.com/Tenken73/Tenken73.github.io/blob/main/TradeNetWork.html" }
+      ]
+    },
+    {
+      "id": "zur",
+      "name": "Zur: Local AI Lab",
+      "icon": "🧠",
+      "status": "planning",
+      "statusLabel": "Blueprint · in progress",
+      "categories": ["ai"],
+      "description": "A private, self-hosted AI workbench: models run locally, my documents stay on my own hardware, and each tool has to earn its place.",
+      "tools": ["Local LLMs", "RAG", "OCR", "Containers"],
+      "links": [{ "label": "See the blueprint", "url": "#zur-blueprint" }]
+    },
+    {
+      "id": "veteran-impact-zones",
+      "name": "Black & Veteran Impact Zones",
+      "icon": "🗺️",
+      "status": "planning",
+      "statusLabel": "Coming soon",
+      "categories": ["research", "data"],
+      "description": "Spatial model examining economic disparities near military bases in Detroit, Baltimore, and Pittsburgh.",
+      "tools": ["ArcGIS Pro", "R", "Spatial Econometrics"],
+      "image": "assets/memes/economist-girlfriend.jpg",
+      "imageAlt": "Economist girlfriend meme",
+      "links": []
+    }
+  ]
+}
